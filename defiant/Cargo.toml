@@ -27,7 +27,7 @@ defiant-derive = { version = "0.1.0", path = "../defiant-derive", optional = tru
 bumpalo = { version = "3.16", features = ["collections"] }
 
 [dev-dependencies]
-criterion = { version = "0.7", default-features = false }
+criterion = { version = "0.8", default-features = false }
 proptest = "1"
 rand = "0.9"
 dhat = "0.3"
