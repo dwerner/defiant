@@ -14,7 +14,7 @@ fn test_proto3_presence() {
     assert_eq!(msg.foo, Some(a::Foo::C(13)));
 
     // Test encoding round-trip
-    let mut buf = Vec::new();
+    let mut buf = alloc::vec::Vec::new();
     msg.encode(&mut buf).unwrap();
     assert!(!buf.is_empty());
 }

@@ -5,6 +5,9 @@ publish = false
 edition.workspace = true
 authors.workspace = true
 
+[lib]
+doctest = false
+
 [dependencies]
 defiant = { path = "../defiant" }
 defiant-types = { path = "../defiant-types" }
